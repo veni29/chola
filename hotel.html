@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Chola</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(
+rgba(0,0,0,0.65),
+rgba(0,0,0,0.65)
+),
+url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600");
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-content h1{
+font-size:80px;
+color:#ff7b00;
+text-shadow:0 0 20px #ff7b00;
+}
+
+.hero-content p{
+font-size:24px;
+margin-top:20px;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#ff7b00;
+color:black;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+}
+
+/* MENU */
+
+.menu{
+padding:80px 8%;
+}
+
+.menu h2{
+text-align:center;
+font-size:45px;
+color:#ff7b00;
+margin-bottom:50px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.food-card{
+background:#111;
+border:2px solid #ff7b00;
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+}
+
+.food-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #ff7b00;
+}
+
+.food-card h3{
+color:#ff7b00;
+}
+
+/* ORDER */
+
+.order{
+padding:80px 8%;
+text-align:center;
+}
+
+.order-box{
+background:#111;
+border:2px solid #ff7b00;
+padding:40px;
+border-radius:20px;
+}
+
+.order-box h2{
+color:#ff7b00;
+margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+text-align:center;
+padding:25px;
+color:#aaa;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:45px;
+}
+
+.hero-content p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>HOTEL CHOLA</h1>
+
+<p>
+Traditional Taste • Fresh Food • Quick Service
+</p>
+
+<a href="tel:9159057050" class="btn">
+Order Now
+</a>
+
+</div>
+
+</section>
+
+<section class="menu">
+
+<h2>OUR MENU</h2>
+
+<div class="menu-grid">
+
+<div class="food-card">
+<h3>☕ Tea</h3>
+</div>
+
+<div class="food-card">
+<h3>☕ Coffee</h3>
+</div>
+
+<div class="food-card">
+<h3>🥘 Idly</h3>
+</div>
+
+<div class="food-card">
+<h3>🥞 Dosai</h3>
+</div>
+
+<div class="food-card">
+<h3>🍚 Pongal</h3>
+</div>
+
+<div class="food-card">
+<h3>🧆 Vadai</h3>
+</div>
+
+<div class="food-card">
+<h3>🥙 Parotta</h3>
+</div>
+
+<div class="food-card">
+<h3>🍋 Lemon Rice</h3>
+</div>
+
+<div class="food-card">
+<h3>🍚 Curd Rice</h3>
+</div>
+
+</div>
+
+</section>
+
+<section class="order">
+
+<div class="order-box">
+
+<h2>Orders Also Available</h2>
+
+<p>
+Freshly prepared food available for takeaway and special orders.
+Contact us for bulk orders and event catering.
+</p>
+
+<br>
+
+<p>
+📞 9159057050
+</p>
+
+<br>
+
+<a href="https://www.instagram.com/hotel_chola_69" class="btn">
+Instagram Page
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Hotel Chola | All Rights Reserved
+
+</footer>
+
+</body>
+</html>

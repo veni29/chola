@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chola Travels</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.65),
+    rgba(0,0,0,0.65)
+    ),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    padding:40px;
+    backdrop-filter:blur(5px);
+}
+
+.hero h1{
+    font-size:80px;
+    color:#ff7b00;
+    text-shadow:0 0 20px #ff7b00;
+}
+
+.hero p{
+    font-size:24px;
+    margin-top:20px;
+    color:#ddd;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#ff7b00;
+    color:black;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* SERVICES */
+
+.services{
+    padding:80px 8%;
+    background:#000;
+}
+
+.services h2{
+    text-align:center;
+    color:#ff7b00;
+    font-size:45px;
+    margin-bottom:50px;
+}
+
+.service-box{
+    background:#111;
+    border:2px solid #ff7b00;
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:30px;
+    text-align:center;
+    transition:.4s;
+}
+
+.service-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #ff7b00;
+}
+
+.service-box h3{
+    color:#ff7b00;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.service-box p{
+    color:#ddd;
+    line-height:1.8;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.contact h2{
+    color:#ff7b00;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contact p{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.insta-btn{
+    display:inline-block;
+    background:#ff7b00;
+    color:black;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:40px;
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    text-align:center;
+    padding:25px;
+    color:#aaa;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.services h2{
+    font-size:32px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>CHOLA TRAVELS</h1>
+
+<p>
+Safe • Comfortable • Affordable Travel Service
+</p>
+
+<a href="tel:9159057050" class="btn">
+Book Now
+</a>
+
+</div>
+
+</section>
+
+<section class="services">
+
+<h2>OUR SERVICES</h2>
+
+<div class="service-box">
+
+<h3>🚗 Car Booking</h3>
+
+<p>
+Local Trips, Outstation Trips, Family Functions,
+Wedding Travel, Temple Visits and Special Tours Available.
+</p>
+
+</div>
+
+<div class="service-box">
+
+<h3>🚌 Tata AC Service</h3>
+
+<p>
+Reliable Goods Transport Service for loading and
+delivering materials safely. Suitable for business
+goods, shop supplies, construction materials,
+agricultural products and local or outstation delivery.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2>CONTACT CHOLA TRAVELS</h2>
+
+<p>📞 9159057050</p>
+
+<a href="https://www.instagram.com/narendran680" class="insta-btn">
+Instagram Page
+</a>
+
+</section>
+
+<footer>
+
+© 2026 Chola Travels | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
